@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programme Officiel — 1ère Édition du Forum National du E-Tourisme</title>
+  <meta name="description" content="Programme officiel de la 1ère Édition du Forum National du E-Tourisme — 18 et 19 Décembre 2026 au Golden Carthage, Gammarth." />
+  <meta name="theme-color" content="#061332" />
+
+  <meta property="og:title" content="Programme Officiel — 1ère Édition du Forum National du E-Tourisme" />
+  <meta property="og:description" content="18 – 19 Décembre 2026 • Golden Carthage – Gammarth. Consultez le programme complet et téléchargez le PDF." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hamza1802.github.io/forum-e-tourisme-2026/" />
+  <meta property="og:image" content="https://hamza1802.github.io/forum-e-tourisme-2026/assets/page-1.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23061332'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%2322d3ee' stroke-width='4'/%3E%3Cpath d='M22 33l7 7 13-15' fill='none' stroke='%23e5b85c' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <style>
+    :root {
+      --bg: #05112c;
+      --bg-glow: #0c2459;
+      --surface: rgba(8, 23, 58, 0.82);
+      --border: rgba(148, 197, 255, 0.16);
+      --text: #f0f6ff;
+      --muted: #9eb4d6;
+      --cyan: #22d3ee;
+      --gold: #e5b85c;
+      --header-h: 64px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-h) + 20px);
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(1100px 600px at 50% -120px, var(--bg-glow) 0%, transparent 70%),
+        var(--bg);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky frosted-glass header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--surface);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--text);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 0.75rem;
+      color: var(--cyan);
+      font-weight: 500;
+    }
+
+    .nav-pills {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      max-width: 100%;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+
+    .nav-pills::-webkit-scrollbar {
+      display: none;
+    }
+
+    .nav-pill {
+      flex: 0 0 auto;
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      transition: color 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .nav-pill:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .nav-pill.active {
+      color: #05112c;
+      background: var(--cyan);
+      border-color: var(--cyan);
+    }
+
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 10px;
+      transition: transform 0.15s ease, filter 0.15s ease, background-color 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #22d3ee 0%, #0ea5e9 100%);
+      color: #041029;
+      box-shadow: 0 4px 16px rgba(34, 211, 238, 0.22);
+    }
+
+    .btn-primary:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    /* Main document viewer */
+    .viewer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .page-card {
+      margin: 0;
+      position: relative;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      background: #061332;
+    }
+
+    .page-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      cursor: zoom-in;
+    }
+
+    .page-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(5, 17, 44, 0.78);
+      backdrop-filter: blur(6px);
+      color: var(--gold);
+      border: 1px solid rgba(229, 184, 92, 0.35);
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    /* Footer */
+    .footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 16px 40px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+
+    .footer-card {
+      padding: 20px 16px;
+      border-radius: 14px;
+      background: rgba(8, 23, 58, 0.55);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .footer a {
+      color: var(--cyan);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Lightbox modal */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(3, 10, 26, 0.94);
+      backdrop-filter: blur(8px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-bar {
+      width: 100%;
+      max-width: 1100px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .lightbox-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lb-btn {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lb-btn:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .lb-btn:disabled {
+      opacity: 0.4;
+      cursor: default;
+    }
+
+    .lightbox-stage {
+      flex: 1 1 auto;
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: auto;
+      min-height: 0;
+    }
+
+    .lightbox-stage img {
+      max-width: 100%;
+      max-height: calc(100vh - 90px);
+      width: auto;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    @media (max-width: 680px) {
+      .topbar-inner {
+        padding: 10px 12px;
+      }
+
+      .nav-pills {
+        order: 3;
+        width: 100%;
+        padding-top: 4px;
+      }
+
+      .btn-secondary .label {
+        display: none;
+      }
+
+      .viewer {
+        padding: 16px 10px 36px;
+        gap: 16px;
+      }
+
+      .page-card {
+        border-radius: 10px;
+      }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-title">Forum National du E-Tourisme</span>
+        <span class="brand-sub">18 – 19 Déc. 2026 • Golden Carthage, Gammarth</span>
+      </div>
+
+      <nav class="nav-pills" aria-label="Navigation du programme">
+        <a class="nav-pill active" href="#page-1" data-target="page-1">Couverture</a>
+        <a class="nav-pill" href="#page-2" data-target="page-2">Jour 1 • Matin</a>
+        <a class="nav-pill" href="#page-3" data-target="page-3">Jour 1 • Après-midi</a>
+        <a class="nav-pill" href="#page-4" data-target="page-4">Jour 2</a>
+      </nav>
+
+      <div class="actions">
+        <a
+          class="btn-secondary"
+          href="programme-forum-e-tourisme-2026.pdf"
+          target="_blank"
+          rel="noopener"
+          title="Ouvrir le PDF dans un nouvel onglet"
+        >
+          <span aria-hidden="true">↗</span>
+          <span class="label">Ouvrir PDF</span>
+        </a>
+        <a
+          class="btn-primary"
+          href="programme-forum-e-tourisme-2026.pdf"
+          download="Programme-Forum-National-E-Tourisme-2026.pdf"
+        >
+          <span aria-hidden="true">↓</span>
+          <span>Télécharger PDF</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="viewer">
+    <figure class="page-card" id="page-1">
+      <span class="page-badge">1 / 4</span>
+      <img
+        src="assets/page-1.jpg"
+        width="1800"
+        height="2314"
+        loading="eager"
+        fetchpriority="high"
+        data-index="0"
+        alt="Programme Officiel — 1ère Édition du Forum National du E-Tourisme (18–19 Décembre 2026, Golden Carthage – Gammarth) : Couverture"
+      />
+    </figure>
+
+    <figure class="page-card" id="page-2">
+      <span class="page-badge">2 / 4</span>
+      <img
+        src="assets/page-2.jpg"
+        width="1800"
+        height="2229"
+        loading="lazy"
+        data-index="1"
+        alt="Programme Jour 1 Matin — Vendredi 18 Décembre 2026 (08h30–12h30) : Accueil, Inauguration du Village des Startups, Ouverture officielle, Séance plénière inaugurale, Panel 1"
+      />
+    </figure>
+
+    <figure class="page-card" id="page-3">
+      <span class="page-badge">3 / 4</span>
+      <img
+        src="assets/page-3.jpg"
+        width="1800"
+        height="2233"
+        loading="lazy"
+        data-index="2"
+        alt="Programme Jour 1 Après-midi — Vendredi 18 Décembre 2026 (12h30–16h30) : Demo Day, Panel 2 Smart City & Smart Destination, Panel 3 Promotion touristique, marketing digital & patrimoine, Clôture"
+      />
+    </figure>
+
+    <figure class="page-card" id="page-4">
+      <span class="page-badge">4 / 4</span>
+      <img
+        src="assets/page-4.jpg"
+        width="1800"
+        height="2231"
+        loading="lazy"
+        data-index="3"
+        alt="Programme Jour 2 — Samedi 19 Décembre 2026 (09h00–13h00) : Ouverture Village des startups, Présentation des solutions numériques, rencontres B2B, Fin de la journée"
+      />
+    </figure>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-card">
+      <div>
+        <strong>1ère Édition du Forum National du E-Tourisme</strong> — « Vers un tourisme innovant, intelligent et durable »
+      </div>
+      <div>18 – 19 Décembre 2026 • Golden Carthage – Gammarth</div>
+      <div class="footer-links">
+        <a href="programme-forum-e-tourisme-2026.pdf" download="Programme-Forum-National-E-Tourisme-2026.pdf">Télécharger le programme (PDF)</a>
+        <span aria-hidden="true">•</span>
+        <a href="#top">Haut de page ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Aperçu agrandi du programme">
+    <div class="lightbox-bar">
+      <span id="lb-caption">Page 1 / 4</span>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn" id="lb-prev" aria-label="Page précédente">← Précédent</button>
+        <button type="button" class="lb-btn" id="lb-next" aria-label="Page suivante">Suivant →</button>
+        <button type="button" class="lb-btn" id="lb-close" aria-label="Fermer l'aperçu">Fermer ✕</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lb-stage">
+      <img id="lb-img" src="" alt="" />
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const navPills = Array.from(document.querySelectorAll('.nav-pill'));
+      const figures = Array.from(document.querySelectorAll('.page-card'));
+      const images = figures.map((fig) => fig.querySelector('img'));
+
+      // Highlight active navigation pill while scrolling
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            const visible = entries
+              .filter((e) => e.isIntersecting)
+              .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+            if (!visible.length) return;
+            const id = visible[0].target.id;
+            navPills.forEach((pill) => {
+              pill.classList.toggle('active', pill.dataset.target === id);
+            });
+          },
+          { rootMargin: '-25% 0px -45% 0px', threshold: [0.1, 0.4, 0.7] }
+        );
+        figures.forEach((fig) => observer.observe(fig));
+      }
+
+      // Lightbox viewer
+      const lightbox = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lb-img');
+      const lbCaption = document.getElementById('lb-caption');
+      const lbPrev = document.getElementById('lb-prev');
+      const lbNext = document.getElementById('lb-next');
+      const lbClose = document.getElementById('lb-close');
+      const lbStage = document.getElementById('lb-stage');
+      let currentIndex = 0;
+
+      function showSlide(index) {
+        currentIndex = Math.max(0, Math.min(images.length - 1, index));
+        const srcImg = images[currentIndex];
+        lbImg.src = srcImg.src;
+        lbImg.alt = srcImg.alt;
+        lbCaption.textContent = `Page ${currentIndex + 1} / ${images.length}`;
+        lbPrev.disabled = currentIndex === 0;
+        lbNext.disabled = currentIndex === images.length - 1;
+      }
+
+      function openLightbox(index) {
+        showSlide(index);
+        lightbox.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      images.forEach((img, idx) => {
+        img.addEventListener('click', () => openLightbox(idx));
+      });
+
+      lbPrev.addEventListener('click', () => showSlide(currentIndex - 1));
+      lbNext.addEventListener('click', () => showSlide(currentIndex + 1));
+      lbClose.addEventListener('click', closeLightbox);
+      lbStage.addEventListener('click', (e) => {
+        if (e.target === lbStage) closeLightbox();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (!lightbox.classList.contains('open')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') showSlide(currentIndex - 1);
+        if (e.key === 'ArrowRight') showSlide(currentIndex + 1);
+      });
+    })();
+  </script>
+</body>
+</html>
